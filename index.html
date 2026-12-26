@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>《霍格華茲埔里分校：冬日魔幻開學宴》入學報名</title>
+  <meta name="description" content="1/16（六）埔里歡樂屋｜在地魔法料理 × 新年交流，快來領取你的入學通知單！">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="🪄 霍格華茲埔里分校：冬日魔幻開學宴｜入學報名">
+  <meta property="og:description" content="1/16（六）14:00 埔里歡樂屋・分類帽等你來分院！">
+  <style>
+    html, body { margin: 0; height: 100%; background: #0b090a; color: #fceabb; font-family: system-ui, 'Noto Sans TC', sans-serif; }
+    #app { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; background: transparent; }
+    .loading { position: fixed; inset: 0; display: grid; place-content: center; text-align: center; gap: 14px; font-size: 18px; line-height: 1.7; padding: 24px; }
+    .loading a { color: #ffd98a; }
+  </style>
+</head>
+<body>
+<div class="loading">
+  <div>🦉 貓頭鷹正在送信，魔法載入中…</div>
+  <div style="font-size:15px;opacity:.8">等很久沒反應？<a id="direct" href="#" target="_blank" rel="noopener">點這裡直接開啟</a></div>
+</div>
+<iframe id="app" title="霍格華茲埔里分校入學報名表" allow="clipboard-write"></iframe>
+<script>
+  // ▼▼▼ 只需要改下面這一行：把引號裡的文字換成你的 Apps Script 網址（結尾是 /exec）▼▼▼
+  var APP_URL = 'https://script.google.com/macros/s/AKfycbxdoVmKHmMfF7IqPt5RvojQZ3-XWVboNTltyz4byh1PCRPajpkSXbobYFgfwIf422M6/exec';
+  // ▲▲▲
+
+  var url = APP_URL + (location.search || '');
+  document.getElementById('app').src = url;
+  document.getElementById('direct').href = url;
+</script>
+</body>
+</html>
